@@ -1,0 +1,284 @@
+{
+    "veg":{
+    "breakfast": [
+      {
+        "food": "Oats (1 cup) + Milk (200ml)",
+        "carbs": "50g",
+        "protein": "12g",
+        "fats": "8g",
+        "importance": "High energy, rich in fiber."
+      },
+      {
+        "food": "Poha (1.5 cups)",
+        "carbs": "60g",
+        "protein": "10g",
+        "fats": "12g",
+        "importance": "Slow-digesting carbs, healthy fats."
+      },
+      {
+        "food": "Whole Wheat Paratha (1) + Curd (100g)",
+        "carbs": "45g",
+        "protein": "10g",
+        "fats": "12g",
+        "importance": "Balanced carbs, protein, fats."
+      },
+      {
+        "food": "Upma (1.5 cups)",
+        "carbs": "55g",
+        "protein": "8g",
+        "fats": "6g",
+        "importance": "Quick-digesting carbs."
+      },
+      {
+        "food": "Aloo Paratha (2) + Curd (100g)",
+        "carbs": "55g",
+        "protein": "7g",
+        "fats": "15g",
+        "importance": "Comfort food with balanced macros."
+      },
+      {
+        "food": "Sabudana Khichdi (1 cup)",
+        "carbs": "45g",
+        "protein": "7g",
+        "fats": "9g",
+        "importance": "Easily digestible, energy-boosting."
+      },
+      {
+        "food": "Methi Thepla (2) + Curd (100g)",
+        "carbs": "50g",
+        "protein": "8g",
+        "fats": "14g",
+        "importance": "High in fiber and plant protein."
+      },
+      {
+        "food": "Banana (1) + Sprouts (1 cup)",
+        "carbs": "28g",
+        "protein": "14g",
+        "fats": "10g",
+        "importance": "Quick energy and muscle repair."
+      }
+    ],
+    "mid_morning_snack": [
+      {
+        "food": "Greek Yogurt (100g) + Nuts (15g)",
+        "carbs": "15g",
+        "protein": "10g",
+        "fats": "8g",
+        "importance": "Protein-packed, probiotics for digestion."
+      },
+      {
+        "food": "Roasted Chana (1 cup)",
+        "carbs": "45g",
+        "protein": "20g",
+        "fats": "5g",
+        "importance": "High protein, fiber-rich."
+      },
+      {
+        "food": "Cottage Cheese (100g) + Berries",
+        "carbs": "10g",
+        "protein": "20g",
+        "fats": "5g",
+        "importance": "Slow-digesting protein for muscle growth."
+      },
+      {
+        "food": "Peanut Chikki (2 small pieces)",
+        "carbs": "30g",
+        "protein": "5g",
+        "fats": "10g",
+        "importance": "Healthy fats and quick carbs."
+      }
+    ],
+    "lunch": [
+      {
+        "food": "Brown Rice (1.5 cups)",
+        "carbs": "80g",
+        "protein": "5g",
+        "fats": "1g",
+        "importance": "Sustained energy from complex carbs."
+      },
+      {
+        "food": "Dal (1 cup)",
+        "carbs": "30g",
+        "protein": "10g",
+        "fats": "2g",
+        "importance": "Rich in plant-based protein."
+      },
+      {
+        "food": "Whole Wheat Roti (2)",
+        "carbs": "65g",
+        "protein": "5g",
+        "fats": "2g",
+        "importance": "High in fiber, good carb source."
+      },
+      {
+        "food": "Paneer Bhurji (100g)",
+        "carbs": "5g",
+        "protein": "25g",
+        "fats": "10g",
+        "importance": "Protein-packed vegetarian meal."
+      },
+      {
+        "food": "Bajra Roti (1)",
+        "carbs": "60g",
+        "protein": "5g",
+        "fats": "3g",
+        "importance": "Good complex carb source."
+      },
+      {
+        "food": "Rajma (1 cup)",
+        "carbs": "40g",
+        "protein": "10g",
+        "fats": "1g",
+        "importance": "Good protein and fiber content."
+      },
+      {
+        "food": "Khichdi (1.5 cups)",
+        "carbs": "70g",
+        "protein": "18g",
+        "fats": "6g",
+        "importance": "Easily digestible, balanced."
+      },
+      {
+        "food": "Curd (100g)",
+        "carbs": "10g",
+        "protein": "4g",
+        "fats": "5g",
+        "importance": "Supports digestion, adds protein."
+      }
+    ],
+    "pre_workout_snack": [
+      {
+        "food": "Banana (1) + Peanut Butter (1 tbsp)",
+        "carbs": "30g",
+        "protein": "6g",
+        "fats": "8g",
+        "importance": "Fast-absorbing carbs, healthy fats."
+      },
+      {
+        "food": "Sweet Potato (1 cup)",
+        "carbs": "45g",
+        "protein": "2g",
+        "fats": "0g",
+        "importance": "Glycogen replenishment before workout."
+      },
+      {
+        "food": "Whey Protein (1 scoop)",
+        "carbs": "3g",
+        "protein": "25g",
+        "fats": "1g",
+        "importance": "Supports muscle fuel during workout."
+      },
+      {
+        "food": "Dates (3) + Almonds (10g)",
+        "carbs": "40g",
+        "protein": "5g",
+        "fats": "6g",
+        "importance": "Quick energy boost before training."
+      }
+    ],
+    "post_workout_meal": [
+      {
+        "food": "Whey Protein (1 scoop) + Water",
+        "carbs": "5g",
+        "protein": "25g",
+        "fats": "2g",
+        "importance": "Rapid muscle recovery after workout."
+      },
+      {
+        "food": "Banana Shake (Milk + Banana)",
+        "carbs": "50g",
+        "protein": "12g",
+        "fats": "6g",
+        "importance": "Replenishes glycogen, provides protein."
+      },
+      {
+        "food": "Sprouts Chaat (1 cup)",
+        "carbs": "40g",
+        "protein": "18g",
+        "fats": "5g",
+        "importance": "Plant-based protein, vitamins."
+      },
+      {
+        "food": "Paneer (50g) + Whole Wheat Bread (2 slices)",
+        "carbs": "50g",
+        "protein": "20g",
+        "fats": "10g",
+        "importance": "Good mix of carbs and protein for recovery."
+      }
+    ],
+    "dinner": [
+      {
+        "food": "Whole Wheat Roti (2)",
+        "carbs": "60g",
+        "protein": "5g",
+        "fats": "3g",
+        "importance": "Balanced carbs for digestion at night."
+      },
+      {
+        "food": "Dal (1 cup)",
+        "carbs": "30g",
+        "protein": "10g",
+        "fats": "2g",
+        "importance": "Provides protein and fiber."
+      },
+      {
+        "food": "Mixed Vegetables (1 cup)",
+        "carbs": "20g",
+        "protein": "4g",
+        "fats": "2g",
+        "importance": "Nutrient-packed for a healthy meal."
+      },
+      {
+        "food": "Grilled Chicken (150g)",
+        "carbs": "0g",
+        "protein": "30g",
+        "fats": "4g",
+        "importance": "Lean protein for muscle recovery."
+      },
+      {
+        "food": "Bajra Roti (1)",
+        "carbs": "55g",
+        "protein": "5g",
+        "fats": "3g",
+        "importance": "Good complex carbs."
+      },
+      {
+        "food": "Soya Chunk Curry (100g)",
+        "carbs": "15g",
+        "protein": "25g",
+        "fats": "6g",
+        "importance": "Plant-based protein, rich in fiber."
+      },
+      {
+        "food": "Paneer Tikka (100g)",
+        "carbs": "5g",
+        "protein": "20g",
+        "fats": "10g",
+        "importance": "High-protein, low-fat Indian dish."
+      }
+    ],
+    "night_snack": [
+      {
+        "food": "Handful of Nuts (20g)",
+        "carbs": "5g",
+        "protein": "6g",
+        "fats": "12g",
+        "importance": "Slow-digesting protein, healthy fats."
+      },
+      {
+        "food": "Warm Milk (200ml) + Turmeric",
+        "carbs": "15g",
+        "protein": "8g",
+        "fats": "6g",
+        "importance": "Promotes recovery and good sleep."
+      },
+      {
+        "food": "Curd (100g) + Flaxseeds (1 tsp)",
+        "carbs": "10g",
+        "protein": "7g",
+        "fats": "7g",
+        "importance": "Probiotics, omega-3s for recovery."
+      }
+    ]
+  }
+}  
